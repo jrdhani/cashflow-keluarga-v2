@@ -1,17 +1,17 @@
 {
-  "id": "/",
+  "id": "./",
   "name": "Cashflow Keluarga v2",
   "short_name": "Cashflow",
   "description": "Pencatat dan pemantau keuangan rumah tangga.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f3dfd5",
   "theme_color": "#e05a47",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "/apple-touch-icon.png",
+      "src": "./apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
