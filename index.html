@@ -8,8 +8,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Cashflow Keluarga">
   <meta name="description" content="Pencatat dan pemantau keuangan rumah tangga.">
-  <link rel="manifest" href="/manifest.json">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <title>Cashflow Keluarga v2</title>
   <style>
     :root {
@@ -422,7 +422,7 @@
     <header>
       <div class="brand">
         <div class="logo">
-          <img src="/apple-touch-icon.png" alt="Logo Cashflow Keluarga v2">
+          <img src="./apple-touch-icon.png" alt="Logo Cashflow Keluarga v2">
         </div>
         <div>
           <h1>Cashflow Keluarga <span class="muted">v2</span></h1>
@@ -1119,7 +1119,7 @@
   render();
 
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-    navigator.serviceWorker.register('/sw.js').catch(() => {});
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
 })();
 </script>
