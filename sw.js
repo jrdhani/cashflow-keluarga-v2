@@ -1,5 +1,5 @@
-const CACHE = 'cashflow-v2-cache-3';
-const ASSETS = ['/', '/index.html', '/manifest.json', '/apple-touch-icon.png'];
+const CACHE = 'cashflow-v2-cache-4';
+const ASSETS = ['./', './index.html', './manifest.json', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   self.skipWaiting();
